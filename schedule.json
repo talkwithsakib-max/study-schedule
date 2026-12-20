@@ -1,17 +1,7 @@
 {
- "generated_at": "2026-12-20T16:41:19+00:00",
+ "generated_at": "2026-12-20T20:59:33+00:00",
  "source": "https://web.livemcq.com/resources/routines",
  "entries": [
-  {
-   "id": "e2b844264759",
-   "exam": "primary",
-   "title": "প্রাইমারি ডেইলি কুইজ",
-   "date": "2026-12-13",
-   "duration_min": 10,
-   "marks": 20,
-   "topic": "বিষয়: English • Part - 1 • Topics: Uses of Article, Degree, One Word Substitution, Translation (E2B & B2E) • Part - 2 • Words (Spelling, Meaning, Synonyms, Antonyms) and • Idioms & Phrases [Words strat with E & F] • • উৎস: • High School English Grammar and Composition by Wren and Martin, • Advanced Learner's Grammar and Composition by Chowdhury and Hossain, • A Passage to the English Language by S.M. Zakir Hossain, • Applied English Grammar and Composition by P. C. Das, • English Grammar in Use by Raymond Murphy, Cliffs TOEFL • Dictionaries (Oxford, Cambridge, Merriam-Webster etc.) • Live MCQ প্রণিত বই ও PDF লেকচার, প্রচলিত যেকোনো গাইড বই, • [সকল বই পড়া জরুরি নয়। গাইড বইয়ের পাশাপাশি উপর্যুক্ত বইগুলোর যেকোনো একটি বেছে নিন]",
-   "url": "https://web.livemcq.com/resources/routines"
-  },
   {
    "id": "5b287a75ea62",
    "exam": "ntrca",
@@ -150,6 +140,26 @@
    "duration_min": 45,
    "marks": 80,
    "topic": "পরীক্ষা - ১৫ • টপিক: • • ১) প্রাথমিক সহকারী শিক্ষক নিয়োগ -২০১৯ [১ম পর্যায়] [সেট - 8586] • পরীক্ষা অনুষ্ঠিত হওয়ার তারিখ: ২৪.০৫.২০১৯ • • ২) প্রাক-প্রাথমিক সহকারী শিক্ষক নিয়োগ পরীক্ষা ২০১৩ (বুড়িগঙ্গা) • পরীক্ষা অনুষ্ঠিত হওয়ার তারিখ: ১৪.০৪.২০১৩ • • ৩) রেজিস্টার্ড বেসরকারি প্রাথমিক নিয়োগ পরীক্ষা-২০১১ (জবা) • পরীক্ষা অনুষ্ঠিত হওয়ার তারিখ: ০৯.১২.২০১১ • • ৪) প্রাথমিক প্রধান শিক্ষক নিয়োগ পরীক্ষা ২০০৯ (জবা) • পরীক্ষা অনুষ্ঠিত হওয়ার তারিখ:১১.০৯.২০০৯ • • ৫) প্রাথমিক সহকারী শিক্ষক নিয়োগ পরীক্ষা ২০০৫ (রাজশাহী বিভাগ) • পরীক্ষা অনুষ্ঠিত হওয়ার তারিখ: ২৬.০৮.২০০৫ • • • এই ৫টি প্রাইমারি জব সল্যুশনের পরীক্ষার প্রশ্ন মডিফাই করে রিভিশন পরীক্ষার প্রশ্ন প্রণীত হবে। তাই এই ৫টি পরীক্ষার প্রশ্ন ও ব্যাখ্যা আর্কাইভ থেকে ভালো করে পড়ে নিন।",
+   "url": "https://web.livemcq.com/resources/routines"
+  },
+  {
+   "id": "b8961a992d6b",
+   "exam": "ntrca",
+   "title": "শিক্ষক নিবন্ধন (NTRCA) প্রস্তুতি [১৯তম]",
+   "date": "2026-12-23",
+   "duration_min": 20,
+   "marks": 40,
+   "topic": "পরীক্ষা - ৫০ • রিভিশন (পরীক্ষা ৪৬ -৪৯)",
+   "url": "https://web.livemcq.com/resources/routines"
+  },
+  {
+   "id": "1a4421527433",
+   "exam": "primary",
+   "title": "প্রাইমারি ডেইলি কুইজ",
+   "date": "2026-12-23",
+   "duration_min": 7,
+   "marks": 20,
+   "topic": "বিষয়: সাধারণ জ্ঞান (বাংলাদেশ বিষয়াবলি) • টপিক: বাংলাদেশের সংবিধান (অনুচ্ছেদ ও সংশোধনী), সরকারি ও বেসরকারি লক্ষ্য, নীতি, পরিকল্পনা (অর্থনৈতিক, সামাজিক, স্বাস্থ্য ও শিক্ষা), কর্মসূচি, বাংলাদেশের আন্তর্জাতিক সম্পর্ক ও পররাষ্ট্র নীতি। • উৎস: বাংলাপিডিয়া, জাতীয় তথ্যবাতায়ন, বোর্ড বই (NCTB ও উন্মুক্ত বিশ্ববিদ্যালয়), যেকোনো ভালো গাইড বই।",
    "url": "https://web.livemcq.com/resources/routines"
   }
  ]
