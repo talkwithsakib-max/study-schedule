@@ -1,17 +1,7 @@
 {
- "generated_at": "2026-12-24T13:06:07+00:00",
+ "generated_at": "2026-12-24T22:25:36+00:00",
  "source": "https://web.livemcq.com/resources/routines",
  "entries": [
-  {
-   "id": "61c3b5a08dfe",
-   "exam": "primary",
-   "title": "প্রাইমারি শিক্ষক নিয়োগ প্রস্তুতি [লং কোর্স]",
-   "date": "2026-12-17",
-   "duration_min": 15,
-   "marks": 30,
-   "topic": "বিষয়: English • Part - 1 • Topics: Uses of Article, Degree, One Word Substitution, Translation (E2B & B2E), Tense, Sentence (Kinds of sentence), Tag question. • Part - 2 • Words (Spelling, Meaning, Synonyms, Antonyms) and • Idioms & Phrases [Words strat with E to H] • • উৎস: • High School English Grammar and Composition by Wren and Martin, • Advanced Learner's Grammar and Composition by Chowdhury and Hossain, • A Passage to the English Language by S.M. Zakir Hossain, • Applied English Grammar and Composition by P. C. Das, • English Grammar in Use by Raymond Murphy, Cliffs TOEFL • Dictionaries (Oxford, Cambridge, Merriam-Webster etc.) • Live MCQ প্রণিত বই ও PDF লেকচার, প্রচলিত যেকোনো গাইড বই, • [সকল বই পড়া জরুরি নয়। গাইড বইয়ের পাশাপাশি উপর্যুক্ত বইগুলোর যেকোনো একটি বেছে নিন]\"",
-   "url": "https://web.livemcq.com/resources/routines"
-  },
   {
    "id": "91539159a932",
    "exam": "primary",
@@ -130,6 +120,26 @@
    "duration_min": 10,
    "marks": 30,
    "topic": "বিষয়: সাধারণ জ্ঞান (বাংলাদেশ বিষয়াবলি) • টপিক: রাষ্ট্র, নাগরিকতা, সরকার ও রাজনীতি, সরকারি ও বেসরকারি লক্ষ্য, নীতি, পরিকল্পনা (অর্থনৈতিক, সামাজিক, স্বাস্থ্য ও শিক্ষা), কর্মসূচি, বাংলাদেশের আন্তর্জাতিক সম্পর্ক ও পররাষ্ট্র নীতি, বাংলাদেশের সংবিধান। • উৎস: বাংলাপিডিয়া, জাতীয় তথ্যবাতায়ন, বোর্ড বই (NCTB ও উন্মুক্ত বিশ্ববিদ্যালয়), যেকোনো ভালো গাইড বই।",
+   "url": "https://web.livemcq.com/resources/routines"
+  },
+  {
+   "id": "5087a7cb1dfe",
+   "exam": "ntrca",
+   "title": "শিক্ষক নিবন্ধন (NTRCA) প্রস্তুতি [১৯তম]",
+   "date": "2026-12-27",
+   "duration_min": 27,
+   "marks": 25,
+   "topic": "পরীক্ষা – ৫১ • বিষয়: গণিত • টপিক: ত্রিভুজ, চতুর্ভুজ ও অন্যান্য বহুভুজ সংক্রান্ত ক্ষেত্রফল ও অন্যান্য প্রয়োগ। • • সোর্স: ষষ্ঠ থেকে উচ্চ-মাধ্যমিক শ্রেণি পর্যন্ত গণিত বোর্ড বই [NCTB ও উন্মুক্ত বিশ্ববিদ্যালয়] এবং যেকোনো ভালো একটি গাইড বই।",
+   "url": "https://web.livemcq.com/resources/routines"
+  },
+  {
+   "id": "54188f67b615",
+   "exam": "primary",
+   "title": "প্রাইমারি ডেইলি কুইজ",
+   "date": "2026-12-27",
+   "duration_min": 7,
+   "marks": 20,
+   "topic": "বিষয়:বাংলা • টপিক: সমাস, এক কথায় প্রকাশ। • উৎস: মাধ্যমিক ব্যাকরণ বই (উভয় সংস্করণ), বাংলা একাডেমি অভিধান, ভাষা শিক্ষা - ড. হায়াৎ মামুদ বা যেকোনো ভালো গাইড বই।",
    "url": "https://web.livemcq.com/resources/routines"
   }
  ]
